@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "topimage": {
+      "type": "http",
+      "url": "https://mcp.opaigc.com/mcp"
+    }
+  }
+}
